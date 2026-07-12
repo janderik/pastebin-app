@@ -1,0 +1,22 @@
+{
+  "name": "pastebin-app",
+  "version": "1.0.0",
+  "description": "Code sharing platform with syntax highlighting",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "highlight.js": "^11.9.0",
+    "uuid": "^9.0.0",
+    "marked": "^11.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "author": "janderik",
+  "license": "MIT"
+}
